@@ -13,5 +13,17 @@ CREATE TABLE IF NOT EXISTS clientes (
 )
 """)
 
-conexao.commit()
+
+def cadastrar():
+  nome = input("Digite o nome do cliente: ")
+  email = input("Digite o email do cliente: ")
+  telefone = input("Digite o telefone do cliente: ")
+  cidade = input("Digite a cidade do cliente: ")
+
+  cursor.execute(
+    "INSERT INTO clientes VALUES"
+    (default, nome, email, telefone, cidade)
+  )
+  conexao.commit()
+  print("Cliente cadastrado com sucesso!")
 
